@@ -27,7 +27,7 @@
     "@fortawesome/fontawesome-free": "7.3.1",
     "@tailwindcss/vite": "4.3.5",
     "@types/lodash": "4.17.27",
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "6.3.0",
     "eslint": "10.15.0",
